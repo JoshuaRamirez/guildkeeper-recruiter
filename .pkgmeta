@@ -6,7 +6,7 @@
 package-as: GuildKeeper_Recruiter
 
 required-dependencies:
-  - guildkeeper
+  - blades-of-law-core
 
 ignore:
   - .github

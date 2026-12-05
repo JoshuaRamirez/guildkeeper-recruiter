@@ -1,10 +1,12 @@
 # BigWigs packager settings for the GuildKeeper Recruiter CurseForge project (the version is the release tag's,
 # @project-version@ in the .toc): the GuildKeeper plugin that switches on recruiting, written into this repository by
-# Forever/Publish/export.sh from the checked release zip. Its .toc says `## Dependencies: GuildKeeper`, so the game
-# requires GuildKeeper. No CurseForge required-dependencies for 0.1.0 (his word, 2026-12-02 15:51): CurseForge would
-# not accept the core's slug while the core project is unlisted or in review, so its app does not install GuildKeeper
-# with this one; install Blades of Law Core alongside it.
+# Forever/Publish/export.sh from the checked release zip. Its .toc says `## Dependencies: GuildKeeper`;
+# required-dependencies makes CurseForge (and its app) install GuildKeeper with it. The entry is GuildKeeper's project
+# slug on CurseForge: export.sh writes the one given (default guildkeeper).
 package-as: GuildKeeper_Recruiter
+
+required-dependencies:
+  - blades-of-law-core
 
 ignore:
   - .github
